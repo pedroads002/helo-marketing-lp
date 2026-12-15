@@ -9,11 +9,15 @@ const STATS = [
 ];
 
 const MESSAGES = [
-  { from: "helo", text: "Oi! Vi que você chamou aqui pelo Instagram. Antes de mais nada, qual é o seu nome?" },
-  { from: "lead", text: "Mariana" },
-  { from: "helo", text: "Prazer, Mariana! Me conta: o que te chamou atenção na harmonização facial?" },
-  { from: "lead", text: "Nunca fiz, queria entender como funciona e os valores" },
-  { from: "helo", text: "Perfeito, já separo um horário de avaliação com a Dra. Camila essa semana. Prefere manhã ou tarde?" },
+  { from: "lead", text: "Olá, gostaria de mais informações sobre a Blefaro, por favor." },
+  { from: "helo", text: "Oi! Tudo bem? Muito prazer, aqui é a Helô. Antes de seguir com seu atendimento, como você se chama?" },
+  { from: "lead", text: "Jaqueline" },
+  { from: "helo", text: "Perfeito, Jaqueline. Me diga: o que mais te incomoda hoje?" },
+  { from: "lead", text: "Tenho bastante pele acima das pálpebras" },
+  { from: "helo", text: "Entendo, Jaqueline. Esse excesso costuma pesar no olhar e incomodar bastante no dia a dia. Há quanto tempo você sente isso?" },
+  { from: "lead", text: "Desde adolescente... mas com 42 anos, e em processo de perda de peso, ficou mais evidente" },
+  { from: "helo", text: "Faz todo sentido, Jaqueline. Com a perda de peso, esse excesso costuma mesmo ficar mais evidente." },
+  { from: "helo", text: "Casos como o seu são mais comuns do que imagina! O que mais te incomoda hoje quando você se olha?" },
 ] as const;
 
 export function Hero() {
@@ -68,23 +72,28 @@ export function Hero() {
                 online
               </span>
             </div>
-            {MESSAGES.map((m, i) =>
-              m.from === "helo" ? (
-                <div key={i} className="flex max-w-[92%] items-end gap-1.5 self-start">
-                  <LogoAvatar size={20} />
-                  <div className="rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
-                    {m.text}
-                  </div>
-                </div>
-              ) : (
-                <div
-                  key={i}
-                  className="max-w-[88%] self-end rounded-[14px] rounded-br-[2px] bg-helo-green-mid px-3.5 py-2.5 text-[13px] text-helo-cream sm:text-[13.5px]"
-                >
-                  {m.text}
-                </div>
-              )
-            )}
+            <div className="relative">
+              <div className="flex max-h-[320px] flex-col gap-3 overflow-y-auto pr-1 [scrollbar-width:thin] sm:max-h-[360px]">
+                {MESSAGES.map((m, i) =>
+                  m.from === "helo" ? (
+                    <div key={i} className="flex max-w-[92%] items-end gap-1.5 self-start">
+                      <LogoAvatar size={20} />
+                      <div className="rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
+                        {m.text}
+                      </div>
+                    </div>
+                  ) : (
+                    <div
+                      key={i}
+                      className="max-w-[88%] self-end rounded-[14px] rounded-br-[2px] bg-helo-green-mid px-3.5 py-2.5 text-[13px] text-helo-cream sm:text-[13.5px]"
+                    >
+                      {m.text}
+                    </div>
+                  )
+                )}
+              </div>
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-white/95 to-transparent" />
+            </div>
           </div>
         </div>
       </div>
