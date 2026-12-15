@@ -1,31 +1,41 @@
+import {
+  MoonStar,
+  Clock,
+  CalendarX,
+  BarChart3,
+  RefreshCw,
+  Stethoscope,
+} from "lucide-react";
+import { IconBadge } from "./IconBadge";
+
 const CARDS = [
   {
-    icon: "📲",
+    icon: MoonStar,
     quote: "O lead chamou de madrugada e só vimos de manhã.",
     body: "Lead de rede social não espera. Se não responde em minutos, ele já escreveu pra outra clínica.",
   },
   {
-    icon: "💬",
+    icon: Clock,
     quote: "A recepção responde quando dá, não quando o paciente precisa.",
     body: "Sem processo, o atendimento depende de quem está livre no momento — e isso varia.",
   },
   {
-    icon: "🗓️",
+    icon: CalendarX,
     quote: "Marcamos consulta com quem nem tinha perfil pro tratamento.",
     body: "Sem qualificação, a agenda enche de casos que não convertem em venda.",
   },
   {
-    icon: "💸",
+    icon: BarChart3,
     quote: "Invisto em anúncio mas não sei o que está funcionando.",
     body: "Sem registro de conversa, é impossível saber onde o funil realmente vaza.",
   },
   {
-    icon: "🔁",
+    icon: RefreshCw,
     quote: "O lead esfriou e ninguém fez o follow-up.",
     body: "Lead que só precisava de mais um contato vira prejuízo por falta de cadência.",
   },
   {
-    icon: "🧑‍⚕️",
+    icon: Stethoscope,
     quote: "Quero vender mais sem contratar mais gente pro WhatsApp.",
     body: "Escalar atendimento manualmente custa salário. Escalar com a Helô, não.",
   },
@@ -45,9 +55,9 @@ export function RecognitionCards() {
           {CARDS.map((c) => (
             <div
               key={c.quote}
-              className="rounded-[22px] border border-[#e7f3d6] bg-white p-5 sm:p-[26px]"
+              className="rounded-[22px] border border-[#e7f3d6] bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_28px_rgba(65,117,74,0.1)] sm:p-[26px]"
             >
-              <div className="text-2xl">{c.icon}</div>
+              <IconBadge icon={c.icon} size={44} />
               <div className="mb-2 mt-3 font-semibold italic">
                 &ldquo;{c.quote}&rdquo;
               </div>

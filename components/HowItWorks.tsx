@@ -33,7 +33,10 @@ export function HowItWorks() {
         </h2>
         <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 sm:gap-[22px] lg:grid-cols-4">
           {STEPS.map((s) => (
-            <div key={s.n} className="sm:p-2">
+            <div
+              key={s.n}
+              className="rounded-2xl transition-transform duration-200 hover:-translate-y-1 sm:p-2"
+            >
               <div className="font-display text-[32px] font-bold text-helo-lime opacity-60 sm:text-[40px]">
                 {s.n}
               </div>

@@ -1,9 +1,12 @@
+import { Inbox, MessageCircle, Timer, CheckCircle2, CalendarCheck } from "lucide-react";
+import { IconBadge } from "./IconBadge";
+
 const STEPS = [
-  { icon: "📥", label: "Lead gerado" },
-  { icon: "💬", label: "Mensagem recebida" },
-  { icon: "⏱️", label: "Resposta a tempo", warn: "[maior ponto de perda]" },
-  { icon: "✅", label: "Qualificado" },
-  { icon: "📅", label: "Agendado" },
+  { icon: Inbox, label: "Lead gerado" },
+  { icon: MessageCircle, label: "Mensagem recebida" },
+  { icon: Timer, label: "Resposta a tempo", warn: "[maior ponto de perda]" },
+  { icon: CheckCircle2, label: "Qualificado" },
+  { icon: CalendarCheck, label: "Agendado" },
 ];
 
 export function ProblemFunnel() {
@@ -27,7 +30,7 @@ export function ProblemFunnel() {
           {STEPS.map((s, i) => (
             <div key={s.label} className="contents">
               <div className="flex items-center gap-4 text-left sm:flex-1 sm:flex-col sm:px-2 sm:text-center">
-                <div className="text-2xl sm:text-[28px]">{s.icon}</div>
+                <IconBadge icon={s.icon} size={44} />
                 <div>
                   <div className="font-semibold sm:mt-2">{s.label}</div>
                   {s.warn && (

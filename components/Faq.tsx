@@ -31,7 +31,7 @@ export function Faq() {
           {ITEMS.map((item) => (
             <div
               key={item.q}
-              className="rounded-2xl border border-[#e7f3d6] bg-white px-5 py-4 sm:rounded-[22px] sm:px-[26px] sm:py-[22px]"
+              className="rounded-2xl border border-[#e7f3d6] bg-white px-5 py-4 transition-colors duration-200 hover:border-helo-lilac sm:rounded-[22px] sm:px-[26px] sm:py-[22px]"
             >
               <div className="mb-2 text-[15px] font-semibold sm:text-base">{item.q}</div>
               <div className="text-[14px] leading-relaxed text-[#3a5543] sm:text-[14.5px]">

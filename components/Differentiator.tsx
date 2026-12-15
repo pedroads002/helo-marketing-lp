@@ -27,7 +27,7 @@ export function Differentiator() {
           </p>
           <a
             href={WHATSAPP_LINK}
-            className="inline-flex items-center gap-2 rounded-full border-[1.5px] border-helo-green-mid px-6 py-3.5 text-[15px] font-semibold text-helo-green-mid"
+            className="inline-flex items-center gap-2 rounded-full border-[1.5px] border-helo-green-mid px-6 py-3.5 text-[15px] font-semibold text-helo-green-mid transition-all duration-200 hover:bg-helo-green-mid hover:text-helo-cream"
           >
             Ver a Helô em ação →
           </a>
@@ -36,7 +36,7 @@ export function Differentiator() {
           {TILES.map((t) => (
             <div
               key={t.title}
-              className="rounded-2xl border border-[#e7f3d6] bg-white px-3 py-5 text-center sm:rounded-[22px] sm:px-6 sm:py-6"
+              className="rounded-2xl border border-[#e7f3d6] bg-white px-3 py-5 text-center transition-all duration-200 hover:-translate-y-0.5 hover:border-helo-lime hover:shadow-[0_12px_24px_rgba(65,117,74,0.12)] sm:rounded-[22px] sm:px-6 sm:py-6"
             >
               <div className="font-display text-[19px] font-bold text-helo-green-mid sm:text-[26px]">
                 {t.title}
