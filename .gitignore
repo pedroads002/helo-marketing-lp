@@ -4,4 +4,11 @@ out
 .vercel
 *.log
 .DS_Store
-.env*.local
+
+# secrets — nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
