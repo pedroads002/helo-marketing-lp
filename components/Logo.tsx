@@ -7,9 +7,15 @@ export function LogoMark({
   variant = "green",
 }: {
   size?: number;
-  variant?: "green" | "lime";
+  variant?: "green" | "lime" | "white";
 }) {
   const gradId = "helo-mark-grad";
+  const fill =
+    variant === "green"
+      ? `url(#${gradId})`
+      : variant === "white"
+        ? "#FFFFFF"
+        : "#C9FD8B";
   return (
     <svg
       width={size}
@@ -25,12 +31,24 @@ export function LogoMark({
           </linearGradient>
         </defs>
       )}
-      <path
-        fill={variant === "green" ? `url(#${gradId})` : "#C9FD8B"}
-        fillRule="evenodd"
-        d={MARK_PATH}
-      />
+      <path fill={fill} fillRule="evenodd" d={MARK_PATH} />
     </svg>
+  );
+}
+
+/** Rounded-square chat-style avatar: brand gradient background with the white mark, as it appears on WhatsApp. */
+export function LogoAvatar({ size = 36 }: { size?: number }) {
+  return (
+    <div
+      className="flex shrink-0 items-center justify-center rounded-[28%]"
+      style={{
+        width: size,
+        height: size,
+        background: "linear-gradient(135deg, #41754A 0%, #4F9B5E 45%, #AB87FE 100%)",
+      }}
+    >
+      <LogoMark size={size * 0.56} variant="white" />
+    </div>
   );
 }
 

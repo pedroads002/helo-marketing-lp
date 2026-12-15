@@ -1,4 +1,4 @@
-import { LogoMark } from "./Logo";
+import { LogoAvatar } from "./Logo";
 import { WHATSAPP_LINK } from "@/lib/constants";
 
 const STATS = [
@@ -7,6 +7,14 @@ const STATS = [
   { value: "0", label: "Leads esquecidos sem resposta" },
   { value: "100%", label: "Conversas registradas e rastreáveis" },
 ];
+
+const MESSAGES = [
+  { from: "helo", text: "Oi! Vi que você chamou aqui pelo Instagram. Antes de mais nada, qual é o seu nome?" },
+  { from: "lead", text: "Mariana" },
+  { from: "helo", text: "Prazer, Mariana! Me conta: o que te chamou atenção na harmonização facial?" },
+  { from: "lead", text: "Nunca fiz, queria entender como funciona e os valores" },
+  { from: "helo", text: "Perfeito, já separo um horário de avaliação com a Dra. Camila essa semana. Prefere manhã ou tarde?" },
+] as const;
 
 export function Hero() {
   return (
@@ -42,15 +50,15 @@ export function Hero() {
               Falar com a Helô agora →
             </a>
             <span className="text-sm font-medium text-helo-green">
-              Veja a Helô funcionando de verdade, sem compromisso
+              Veja a Helô atendendo um lead de verdade
             </span>
           </div>
         </div>
 
         <div className="relative z-10 w-full max-w-[420px] rounded-[24px] bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] p-5 sm:rounded-[28px] sm:p-7 lg:flex-1 lg:basis-[380px]">
           <div className="flex flex-col gap-3 rounded-[18px] bg-white/95 p-4 shadow-[0_20px_40px_rgba(47,107,63,0.14)] backdrop-blur-sm sm:p-[18px]">
-            <div className="flex items-center gap-2 border-b border-[#eef3e6] pb-2.5">
-              <LogoMark size={22} />
+            <div className="flex items-center gap-2.5 border-b border-[#eef3e6] pb-2.5">
+              <LogoAvatar size={28} />
               <span className="text-sm font-semibold">Helô · agora</span>
               <span className="ml-auto flex items-center gap-1.5 text-[11px] font-medium text-helo-green">
                 <span className="relative flex h-2 w-2">
@@ -60,17 +68,23 @@ export function Hero() {
                 online
               </span>
             </div>
-            <div className="max-w-[88%] self-start rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
-              Oi! Recebemos sua mensagem — aqui é a equipe. Como você se
-              chama?
-            </div>
-            <div className="max-w-[88%] self-end rounded-[14px] rounded-br-[2px] bg-[#dff6c6] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
-              Juliana, sou dona de uma clínica odonto
-            </div>
-            <div className="max-w-[88%] self-start rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
-              Juliana, qual sua área de atuação e qual tem sido sua maior
-              dificuldade hoje?
-            </div>
+            {MESSAGES.map((m, i) =>
+              m.from === "helo" ? (
+                <div key={i} className="flex max-w-[92%] items-end gap-1.5 self-start">
+                  <LogoAvatar size={20} />
+                  <div className="rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
+                    {m.text}
+                  </div>
+                </div>
+              ) : (
+                <div
+                  key={i}
+                  className="max-w-[88%] self-end rounded-[14px] rounded-br-[2px] bg-helo-green-mid px-3.5 py-2.5 text-[13px] text-helo-cream sm:text-[13.5px]"
+                >
+                  {m.text}
+                </div>
+              )
+            )}
           </div>
         </div>
       </div>
