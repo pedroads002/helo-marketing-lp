@@ -15,7 +15,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Helô — Atendimento de IA para clínicas",
+  title: "Helô - IA de Performance Para Clínicas",
   description:
     "A Helô atende, qualifica e deixa o lead pronto pra fechar, 24 horas por dia, direto no WhatsApp.",
 };
