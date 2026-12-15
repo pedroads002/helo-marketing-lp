@@ -5,7 +5,7 @@ export function Nav() {
   return (
     <nav className="sticky top-0 z-20 border-b border-[#e7f3d6]/0 bg-helo-cream/80 backdrop-blur-sm">
       <div className="mx-auto flex max-w-[1180px] items-center justify-between px-5 py-3 sm:px-8 sm:py-4">
-        <Logo size={30} />
+        <Logo size={38} />
         <div className="flex flex-wrap items-center gap-7 text-sm font-medium">
           <a href="#como-funciona" className="hidden md:inline">
             Como funciona

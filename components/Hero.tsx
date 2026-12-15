@@ -92,7 +92,7 @@ export function Hero() {
                   )
                 )}
               </div>
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-white/95 to-transparent" />
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-4 bg-gradient-to-t from-white/70 to-transparent" />
             </div>
           </div>
         </div>
