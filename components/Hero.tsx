@@ -2,7 +2,7 @@ import { LogoAvatar } from "./Logo";
 import { WHATSAPP_LINK } from "@/lib/constants";
 
 const STATS = [
-  { value: "24h", label: "Atendimento ativo, todo santo dia" },
+  { value: "24h", label: "Atendimento ativo, 7 dias por semana" },
   { value: "Segundos", label: "Tempo de resposta ao lead" },
   { value: "0", label: "Leads esquecidos sem resposta" },
   { value: "100%", label: "Conversas registradas e rastreáveis" },
@@ -37,7 +37,7 @@ export function Hero() {
             Assistente de IA para clínicas de saúde e estética
           </div>
           <h1 className="mb-4 font-display text-[32px] font-bold leading-[1.15] sm:mb-5 sm:text-[42px] lg:mb-[22px] lg:text-[52px] lg:leading-[1.12]">
-            Seu lead chama no Instagram.
+            Seu lead chama no WhatsApp.
             <br />
             <span className="text-gradient">A Helô já responde.</span>
           </h1>
