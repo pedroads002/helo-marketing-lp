@@ -10,26 +10,26 @@ const STATS = [
 
 export function Hero() {
   return (
-    <section className="px-8 pb-10 pt-14">
-      <div className="mx-auto flex max-w-[1180px] flex-wrap items-center gap-14">
-        <div className="min-w-0 flex-1 basis-[520px]">
-          <div className="mb-[18px] text-[13px] font-semibold uppercase tracking-[0.18em] text-helo-green">
+    <section className="px-5 pb-8 pt-10 sm:px-8 sm:pb-10 sm:pt-14">
+      <div className="mx-auto flex max-w-[1180px] flex-col items-start gap-10 lg:flex-row lg:items-center lg:gap-14">
+        <div className="min-w-0 w-full lg:flex-1 lg:basis-[520px]">
+          <div className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-helo-green sm:mb-[18px] sm:text-[13px] sm:tracking-[0.18em]">
             Assistente de IA para clínicas de saúde e estética
           </div>
-          <h1 className="mb-[22px] font-display text-[52px] font-bold leading-[1.12]">
+          <h1 className="mb-4 font-display text-[32px] font-bold leading-[1.15] sm:mb-5 sm:text-[42px] lg:mb-[22px] lg:text-[52px] lg:leading-[1.12]">
             Seu lead chama no Instagram.
             <br />
             <span className="text-gradient">A Helô já responde.</span>
           </h1>
-          <p className="mb-8 max-w-[520px] text-lg leading-relaxed text-[#3a5543]">
+          <p className="mb-6 max-w-[520px] text-[15px] leading-relaxed text-[#3a5543] sm:mb-8 sm:text-lg">
             Enquanto sua equipe está ocupada, a Helô atende, conduz a
             conversa e já deixa o lead pronto para fechar — 24 horas por
             dia, direto no WhatsApp.
           </p>
-          <div className="flex flex-wrap items-center gap-[18px]">
+          <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-[18px]">
             <a
               href={WHATSAPP_LINK}
-              className="inline-flex items-center gap-2.5 rounded-full bg-helo-green-mid px-[30px] py-4 text-base font-semibold text-helo-cream shadow-[0_10px_24px_rgba(47,107,63,0.25)]"
+              className="inline-flex items-center gap-2.5 rounded-full bg-helo-green-mid px-6 py-3.5 text-[15px] font-semibold text-helo-cream shadow-[0_10px_24px_rgba(47,107,63,0.25)] sm:px-[30px] sm:py-4 sm:text-base"
             >
               Falar com a Helô agora →
             </a>
@@ -39,20 +39,20 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="min-w-[280px] max-w-[420px] flex-1 basis-[380px] rounded-[28px] bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] p-7">
-          <div className="flex flex-col gap-3 rounded-[18px] bg-white p-[18px] shadow-[0_20px_40px_rgba(47,107,63,0.12)]">
+        <div className="w-full max-w-[420px] rounded-[24px] bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] p-5 sm:rounded-[28px] sm:p-7 lg:flex-1 lg:basis-[380px]">
+          <div className="flex flex-col gap-3 rounded-[18px] bg-white p-4 shadow-[0_20px_40px_rgba(47,107,63,0.12)] sm:p-[18px]">
             <div className="flex items-center gap-2 border-b border-[#eef3e6] pb-2.5">
               <SmileyIcon size={22} />
               <span className="text-sm font-semibold">Helô · agora</span>
             </div>
-            <div className="max-w-[88%] self-start rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13.5px]">
+            <div className="max-w-[88%] self-start rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
               Oi! Recebemos sua mensagem — aqui é a equipe. Como você se
               chama?
             </div>
-            <div className="max-w-[88%] self-end rounded-[14px] rounded-br-[2px] bg-[#dff6c6] px-3.5 py-2.5 text-[13.5px]">
+            <div className="max-w-[88%] self-end rounded-[14px] rounded-br-[2px] bg-[#dff6c6] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
               Juliana, sou dona de uma clínica odonto
             </div>
-            <div className="max-w-[88%] self-start rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13.5px]">
+            <div className="max-w-[88%] self-start rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
               Juliana, qual sua área de atuação e qual tem sido sua maior
               dificuldade hoje?
             </div>
@@ -60,16 +60,16 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="mx-auto mt-[52px] flex max-w-[1180px] flex-wrap gap-5">
+      <div className="mx-auto mt-8 grid max-w-[1180px] grid-cols-2 gap-3 sm:mt-[52px] sm:flex sm:flex-wrap sm:gap-5">
         {STATS.map((s) => (
           <div
             key={s.label}
-            className="flex-1 min-w-[150px] rounded-[22px] border border-[#e7f3d6] bg-white px-6 py-6 text-center"
+            className="rounded-2xl border border-[#e7f3d6] bg-white px-4 py-5 text-center sm:min-w-[150px] sm:flex-1 sm:rounded-[22px] sm:px-6 sm:py-6"
           >
-            <div className="font-display text-[30px] font-bold text-helo-green-mid">
+            <div className="font-display text-[22px] font-bold text-helo-green-mid sm:text-[30px]">
               {s.value}
             </div>
-            <div className="mt-1 text-[13px] text-helo-green">{s.label}</div>
+            <div className="mt-1 text-[11.5px] text-helo-green sm:text-[13px]">{s.label}</div>
           </div>
         ))}
       </div>

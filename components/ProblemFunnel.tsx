@@ -8,35 +8,40 @@ const STEPS = [
 
 export function ProblemFunnel() {
   return (
-    <section className="bg-white px-8 py-[100px]">
+    <section className="bg-white px-5 py-16 sm:px-8 sm:py-20 lg:py-[100px]">
       <div className="mx-auto max-w-[1180px]">
-        <div className="text-center text-[13px] font-semibold uppercase tracking-[0.18em] text-helo-green">
+        <div className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-helo-green sm:text-[13px] sm:tracking-[0.18em]">
           O problema que ninguém conta
         </div>
-        <h2 className="mx-auto mt-4 mb-5 max-w-[720px] text-center font-display text-[38px] font-bold leading-[1.25]">
+        <h2 className="mx-auto mt-4 mb-4 max-w-[720px] text-center font-display text-[26px] font-bold leading-[1.3] sm:mb-5 sm:text-[32px] lg:text-[38px] lg:leading-[1.25]">
           O dinheiro não some no anúncio.
           <br />
           <span className="text-gradient">Ele some no silêncio.</span>
         </h2>
-        <p className="mx-auto mb-14 max-w-[560px] text-center text-base leading-relaxed text-[#3a5543]">
+        <p className="mx-auto mb-8 max-w-[560px] text-center text-[15px] leading-relaxed text-[#3a5543] sm:mb-14 sm:text-base">
           Entre o lead clicar no anúncio e o paciente sentar na cadeira
           existe uma janela de minutos. Fora dela, ele já escreveu pra
           clínica do lado.
         </p>
-        <div className="flex flex-wrap items-stretch justify-between gap-y-6 rounded-3xl bg-helo-cream p-9">
+        <div className="flex flex-col items-stretch gap-4 rounded-3xl bg-helo-cream p-6 sm:flex-row sm:flex-wrap sm:justify-between sm:gap-y-6 sm:p-9">
           {STEPS.map((s, i) => (
             <div key={s.label} className="contents">
-              <div className="flex-1 px-2 text-center">
-                <div className="text-[28px]">{s.icon}</div>
-                <div className="mt-2 font-semibold">{s.label}</div>
-                {s.warn && (
-                  <div className="mt-1 text-xs font-semibold text-[#c0586a]">
-                    {s.warn}
-                  </div>
-                )}
+              <div className="flex items-center gap-4 text-left sm:flex-1 sm:flex-col sm:px-2 sm:text-center">
+                <div className="text-2xl sm:text-[28px]">{s.icon}</div>
+                <div>
+                  <div className="font-semibold sm:mt-2">{s.label}</div>
+                  {s.warn && (
+                    <div className="text-xs font-semibold text-[#c0586a] sm:mt-1">
+                      {s.warn}
+                    </div>
+                  )}
+                </div>
               </div>
               {i < STEPS.length - 1 && (
-                <div className="self-center text-xl text-[#9db79e]">→</div>
+                <div className="pl-1 text-xl text-[#9db79e] sm:self-center sm:pl-0">
+                  <span className="sm:hidden">↓</span>
+                  <span className="hidden sm:inline">→</span>
+                </div>
               )}
             </div>
           ))}

@@ -33,19 +33,19 @@ const CARDS = [
 
 export function RecognitionCards() {
   return (
-    <section className="px-8 py-[100px]">
+    <section className="px-5 py-16 sm:px-8 sm:py-20 lg:py-[100px]">
       <div className="mx-auto max-w-[1180px]">
-        <div className="text-center text-[13px] font-semibold uppercase tracking-[0.18em] text-helo-green">
+        <div className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-helo-green sm:text-[13px] sm:tracking-[0.18em]">
           Para quem é a Helô
         </div>
-        <h2 className="mx-auto mt-4 mb-14 max-w-[680px] text-center font-display text-[36px] font-bold leading-[1.25]">
+        <h2 className="mx-auto mt-4 mb-8 max-w-[680px] text-center font-display text-[26px] font-bold leading-[1.3] sm:mb-14 sm:text-[32px] lg:text-[36px] lg:leading-[1.25]">
           Reconhece alguma dessas situações?
         </h2>
-        <div className="grid grid-cols-1 gap-[22px] sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-[22px] lg:grid-cols-3">
           {CARDS.map((c) => (
             <div
               key={c.quote}
-              className="rounded-[22px] border border-[#e7f3d6] bg-white p-[26px]"
+              className="rounded-[22px] border border-[#e7f3d6] bg-white p-5 sm:p-[26px]"
             >
               <div className="text-2xl">{c.icon}</div>
               <div className="mb-2 mt-3 font-semibold italic">
