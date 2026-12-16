@@ -7,7 +7,7 @@ const STEPS = [
   {
     n: "02",
     title: "Conduz a conversa",
-    body: "Faz as perguntas certas: área de atuação, se já tem alguma solução, principal dificuldade, estrutura do negócio.",
+    body: "Pergunta o nome do paciente, o que mais o incomoda e há quanto tempo — sempre em um tom humano, formal e acolhedor.",
   },
   {
     n: "03",
