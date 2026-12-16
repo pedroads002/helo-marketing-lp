@@ -2,7 +2,7 @@
 
 Landing page (página de vendas) da **Helô**, assistente de IA de atendimento e qualificação de pacientes via WhatsApp para clínicas de saúde e estética.
 
-Esta é a primeira versão de código, baseada no protótipo visual aprovado em andamento. O conteúdo ainda está sendo refinado diariamente — trechos marcados com `[preencher: ...]` indicam dados reais que ainda faltam (métricas, prazos, casos de uso específicos).
+O conteúdo e o visual ainda estão sendo refinados diariamente. Qualquer informação real que ainda não esteja disponível (métricas, prazos, casos de uso) deve ser marcada no texto com `[preencher: ...]` e nunca inventada; hoje não há nenhuma marcação pendente.
 
 ## Stack
 
