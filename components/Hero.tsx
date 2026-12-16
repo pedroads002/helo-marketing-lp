@@ -5,8 +5,8 @@ import { WHATSAPP_LINK } from "@/lib/constants";
 
 const STATS = [
   { value: "24h", label: "Atendimento ativo, 7 dias por semana" },
-  { value: "Segundos", label: "Tempo de resposta ao lead" },
-  { value: "0", label: "Leads esquecidos sem resposta" },
+  { value: "Segundos", label: "Tempo de resposta ao paciente" },
+  { value: "0", label: "Pacientes esquecidos sem resposta" },
   { value: "100%", label: "Conversas registradas e rastreáveis" },
 ];
 
@@ -40,14 +40,14 @@ export function Hero() {
             />
             Assistente de IA para clínicas de saúde e estética
           </div>
-          <h1 className="mb-4 font-display text-[32px] font-bold leading-[1.15] sm:mb-5 sm:text-[42px] lg:mb-[22px] lg:text-[52px] lg:leading-[1.12]">
-            Seu lead chama no WhatsApp.
+          <h1 className="mb-4 text-balance font-display text-[32px] font-bold leading-[1.15] sm:mb-5 sm:text-[42px] lg:mb-[22px] lg:text-[52px] lg:leading-[1.12]">
+            Seu paciente chama no WhatsApp.
             <br />
             <span className="text-gradient">A Helô já responde.</span>
           </h1>
           <p className="mb-6 max-w-[520px] text-[15px] leading-relaxed text-[#3a5543] sm:mb-8 sm:text-lg">
             Enquanto sua equipe está ocupada, a Helô atende, conduz a
-            conversa e já deixa o lead pronto para fechar — 24 horas por
+            conversa e já deixa o paciente pronto para fechar — 24 horas por
             dia, direto no WhatsApp.
           </p>
           <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-[18px]">
@@ -58,7 +58,7 @@ export function Hero() {
               Falar com a Helô agora →
             </a>
             <span className="text-sm font-medium text-helo-green">
-              Veja a Helô atendendo um lead de verdade
+              Veja a Helô atendendo um paciente de verdade
             </span>
           </div>
         </div>

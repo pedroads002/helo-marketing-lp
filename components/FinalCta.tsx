@@ -12,11 +12,11 @@ export function FinalCta() {
     >
       <div className="mx-auto max-w-[640px] text-center">
         <h2 className="mb-3 font-display text-[26px] font-bold leading-[1.3] sm:mb-[18px] sm:text-[30px] lg:text-[38px] lg:leading-[1.25]">
-          Pare de perder lead por demora.
+          Pare de perder pacientes por demora.
         </h2>
         <p className="mb-7 text-[15px] leading-relaxed text-[#3a5543] sm:mb-8 sm:text-base">
           Fale com a Helô agora mesmo e veja, na prática, como ela atenderia
-          o seu próximo lead.
+          o seu próximo paciente.
         </p>
         <a
           href={WHATSAPP_LINK}

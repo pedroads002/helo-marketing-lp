@@ -13,7 +13,7 @@ const ITEMS: { q: string; a: React.ReactNode }[] = [
     a: "No sistema interno da Helô existe uma opção de conectar o WhatsApp que já utiliza na sua operação, pode ser o mesmo número ou um número novo — você faz essa escolha.",
   },
   {
-    q: "E se o lead sair do roteiro, fizer outra pergunta?",
+    q: "E se o paciente sair do roteiro, fizer outra pergunta?",
     a: (
       <>
         A Helô conta com milhares de casos registrados, possui uma série de

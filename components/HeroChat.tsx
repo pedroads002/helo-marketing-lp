@@ -4,13 +4,13 @@ import { useEffect, useRef, useState } from "react";
 import { LogoAvatar } from "./Logo";
 
 const MESSAGES = [
-  { from: "lead", text: "Olá, gostaria de mais informações sobre a Blefaro, por favor." },
+  { from: "patient", text: "Olá, gostaria de mais informações sobre a Blefaro, por favor." },
   { from: "helo", text: "Oi! Tudo bem? Muito prazer, aqui é a Helô. Antes de seguir com seu atendimento, como você se chama?" },
-  { from: "lead", text: "Jaqueline" },
+  { from: "patient", text: "Jaqueline" },
   { from: "helo", text: "Perfeito, Jaqueline. Me diga: o que mais te incomoda hoje?" },
-  { from: "lead", text: "Tenho bastante pele acima das pálpebras" },
+  { from: "patient", text: "Tenho bastante pele acima das pálpebras" },
   { from: "helo", text: "Entendo, Jaqueline. Esse excesso costuma pesar no olhar e incomodar bastante no dia a dia. Há quanto tempo você sente isso?" },
-  { from: "lead", text: "Desde adolescente... mas com 42 anos, e em processo de perda de peso, ficou mais evidente" },
+  { from: "patient", text: "Desde adolescente... mas com 42 anos, e em processo de perda de peso, ficou mais evidente" },
   { from: "helo", text: "Faz todo sentido, Jaqueline. Com a perda de peso, esse excesso costuma mesmo ficar mais evidente." },
   { from: "helo", text: "Casos como o seu são mais comuns do que imagina! O que mais te incomoda hoje quando você se olha?" },
 ] as const;
@@ -99,7 +99,7 @@ export function HeroChat() {
       <div
         ref={listRef}
         role="region"
-        aria-label="Exemplo de conversa entre a Helô e um lead"
+        aria-label="Exemplo de conversa entre a Helô e um paciente"
         tabIndex={0}
         onScroll={(e) => setScrolled(e.currentTarget.scrollTop > 4)}
         className="flex max-h-[320px] flex-col gap-3 overflow-y-auto pr-1 [scrollbar-width:thin] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-helo-lilac sm:max-h-[360px]"

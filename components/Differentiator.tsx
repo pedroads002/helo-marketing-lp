@@ -1,7 +1,7 @@
 import { WHATSAPP_LINK } from "@/lib/constants";
 
 const TILES = [
-  { title: "Instantâneo", sub: "Primeira resposta ao lead" },
+  { title: "Instantâneo", sub: "Primeira resposta ao paciente" },
   { title: "Estruturado", sub: "Roteiro de qualificação completo" },
   { title: "Automático", sub: "Aviso ao time já pronto pra fechar" },
   { title: "Sem conflito", sub: "Pausa sozinha com humano na conversa" },

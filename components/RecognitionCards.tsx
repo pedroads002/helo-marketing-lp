@@ -11,8 +11,8 @@ import { IconBadge } from "./IconBadge";
 const CARDS = [
   {
     icon: MoonStar,
-    quote: "O lead chamou de madrugada e só vimos de manhã.",
-    body: "Lead de rede social não espera. Se não responde em minutos, ele já escreveu pra outra clínica.",
+    quote: "O paciente chamou de madrugada e só vimos de manhã.",
+    body: "Paciente de rede social não espera. Se não responde em minutos, ele já escreveu pra outra clínica.",
   },
   {
     icon: Clock,
@@ -31,8 +31,8 @@ const CARDS = [
   },
   {
     icon: RefreshCw,
-    quote: "O lead esfriou e ninguém fez o follow-up.",
-    body: "Lead que só precisava de mais um contato vira prejuízo por falta de cadência.",
+    quote: "O paciente esfriou e ninguém fez o follow-up.",
+    body: "Paciente que só precisava de mais um contato vira prejuízo por falta de cadência.",
   },
   {
     icon: Stethoscope,

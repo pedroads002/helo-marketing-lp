@@ -47,7 +47,7 @@ export function HowItWorks() {
           Como a Helô funciona
         </div>
         <h2 className="mx-auto mt-4 mb-8 max-w-[720px] text-center font-display text-[26px] font-bold leading-[1.3] text-helo-cream sm:mb-14 sm:text-[32px] lg:text-[36px] lg:leading-[1.25]">
-          Do primeiro &ldquo;oi&rdquo; ao lead qualificado — sem você operar.
+          Do primeiro &ldquo;oi&rdquo; ao paciente qualificado — sem você operar.
         </h2>
         <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 sm:gap-[22px] lg:grid-cols-4">
           {STEPS.map((s, i) => (

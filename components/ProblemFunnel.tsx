@@ -2,7 +2,7 @@ import { Inbox, MessageCircle, Timer, CheckCircle2, CalendarCheck } from "lucide
 import { IconBadge } from "./IconBadge";
 
 const STEPS = [
-  { icon: Inbox, label: "Lead gerado" },
+  { icon: Inbox, label: "Novo paciente" },
   { icon: MessageCircle, label: "Mensagem recebida" },
   { icon: Timer, label: "Resposta a tempo", warn: "[maior ponto de perda]" },
   { icon: CheckCircle2, label: "Qualificado" },
@@ -22,8 +22,8 @@ export function ProblemFunnel() {
           <span className="text-gradient">Ele some no silêncio.</span>
         </h2>
         <p className="mx-auto mb-8 max-w-[560px] text-center text-[15px] leading-relaxed text-[#3a5543] sm:mb-14 sm:text-base">
-          Entre o lead clicar no anúncio e o paciente sentar na cadeira
-          existe uma janela de minutos. Fora dela, ele já escreveu pra
+          Entre o paciente clicar no anúncio e sentar na cadeira existe uma
+          janela de minutos. Fora dela, ele já escreveu pra
           clínica do lado.
         </p>
         <div className="flex flex-col items-stretch gap-4 rounded-3xl bg-helo-cream p-6 sm:flex-row sm:flex-wrap sm:justify-between sm:gap-y-6 sm:p-9">
