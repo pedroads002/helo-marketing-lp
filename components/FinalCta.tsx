@@ -2,7 +2,14 @@ import { WHATSAPP_LINK } from "@/lib/constants";
 
 export function FinalCta() {
   return (
-    <section className="bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] px-5 py-16 sm:px-8 sm:py-20 lg:py-[110px]">
+    <section
+      className="px-5 py-16 sm:px-8 sm:py-20 lg:py-[110px]"
+      style={{
+        backgroundImage:
+          "radial-gradient(rgba(65,117,74,0.12) 1px, transparent 1px), linear-gradient(to bottom right, #dff6c6, #e7ddfb)",
+        backgroundSize: "24px 24px, 100% 100%",
+      }}
+    >
       <div className="mx-auto max-w-[640px] text-center">
         <h2 className="mb-3 font-display text-[26px] font-bold leading-[1.3] sm:mb-[18px] sm:text-[30px] lg:text-[38px] lg:leading-[1.25]">
           Pare de perder lead por demora.

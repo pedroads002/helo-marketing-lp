@@ -1,29 +1,19 @@
+import { Sparkles } from "lucide-react";
 import { LogoAvatar } from "./Logo";
+import { HeroChat } from "./HeroChat";
 import { WHATSAPP_LINK } from "@/lib/constants";
 
 const STATS = [
-  { value: "24h", label: "Atendimento ativo, 7 dias por semana" },
+  { value: "24h", label: "Atendimento ativo, 7 dias por semana" },
   { value: "Segundos", label: "Tempo de resposta ao lead" },
   { value: "0", label: "Leads esquecidos sem resposta" },
   { value: "100%", label: "Conversas registradas e rastreáveis" },
 ];
 
-const MESSAGES = [
-  { from: "lead", text: "Olá, gostaria de mais informações sobre a Blefaro, por favor." },
-  { from: "helo", text: "Oi! Tudo bem? Muito prazer, aqui é a Helô. Antes de seguir com seu atendimento, como você se chama?" },
-  { from: "lead", text: "Jaqueline" },
-  { from: "helo", text: "Perfeito, Jaqueline. Me diga: o que mais te incomoda hoje?" },
-  { from: "lead", text: "Tenho bastante pele acima das pálpebras" },
-  { from: "helo", text: "Entendo, Jaqueline. Esse excesso costuma pesar no olhar e incomodar bastante no dia a dia. Há quanto tempo você sente isso?" },
-  { from: "lead", text: "Desde adolescente... mas com 42 anos, e em processo de perda de peso, ficou mais evidente" },
-  { from: "helo", text: "Faz todo sentido, Jaqueline. Com a perda de peso, esse excesso costuma mesmo ficar mais evidente." },
-  { from: "helo", text: "Casos como o seu são mais comuns do que imagina! O que mais te incomoda hoje quando você se olha?" },
-] as const;
-
 export function Hero() {
   return (
     <section
-      className="relative overflow-hidden px-5 pb-8 pt-10 sm:px-8 sm:pb-10 sm:pt-14"
+      className="relative isolate overflow-hidden px-5 pb-8 pt-10 sm:px-8 sm:pb-10 sm:pt-14"
       style={{
         backgroundImage:
           "radial-gradient(rgba(65,117,74,0.14) 1px, transparent 1px)",
@@ -31,9 +21,23 @@ export function Hero() {
         backgroundPosition: "-12px -12px",
       }}
     >
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-24 top-4 -z-10 h-[260px] w-[260px] animate-aurora-a rounded-full bg-helo-lime/50 blur-3xl will-change-transform motion-reduce:animate-none sm:h-[380px] sm:w-[380px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 top-32 -z-10 h-[280px] w-[280px] animate-aurora-b rounded-full bg-helo-lilac/30 blur-3xl will-change-transform motion-reduce:animate-none sm:h-[440px] sm:w-[440px]"
+      />
       <div className="mx-auto flex max-w-[1180px] flex-col items-start gap-10 lg:flex-row lg:items-center lg:gap-14">
         <div className="min-w-0 w-full lg:flex-1 lg:basis-[520px]">
-          <div className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-helo-green sm:mb-[18px] sm:text-[13px] sm:tracking-[0.18em]">
+          <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-2xl border border-helo-green/15 bg-white/70 px-3 py-1.5 text-[11px] font-semibold uppercase leading-snug tracking-[0.12em] text-helo-green backdrop-blur-sm sm:mb-5 sm:rounded-full sm:px-4 sm:py-2 sm:text-[12px] sm:tracking-[0.16em]">
+            <Sparkles
+              size={15}
+              strokeWidth={2.25}
+              aria-hidden="true"
+              className="shrink-0 text-helo-lilac"
+            />
             Assistente de IA para clínicas de saúde e estética
           </div>
           <h1 className="mb-4 font-display text-[32px] font-bold leading-[1.15] sm:mb-5 sm:text-[42px] lg:mb-[22px] lg:text-[52px] lg:leading-[1.12]">
@@ -72,28 +76,7 @@ export function Hero() {
                 online
               </span>
             </div>
-            <div className="relative">
-              <div className="flex max-h-[320px] flex-col gap-3 overflow-y-auto pr-1 [scrollbar-width:thin] sm:max-h-[360px]">
-                {MESSAGES.map((m, i) =>
-                  m.from === "helo" ? (
-                    <div key={i} className="flex max-w-[92%] items-end gap-1.5 self-start">
-                      <LogoAvatar size={20} />
-                      <div className="rounded-[14px] rounded-bl-[2px] bg-[#f1f7ea] px-3.5 py-2.5 text-[13px] sm:text-[13.5px]">
-                        {m.text}
-                      </div>
-                    </div>
-                  ) : (
-                    <div
-                      key={i}
-                      className="max-w-[88%] self-end rounded-[14px] rounded-br-[2px] bg-helo-green-mid px-3.5 py-2.5 text-[13px] text-helo-cream sm:text-[13.5px]"
-                    >
-                      {m.text}
-                    </div>
-                  )
-                )}
-              </div>
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-4 bg-gradient-to-t from-white/70 to-transparent" />
-            </div>
+            <HeroChat />
           </div>
         </div>
       </div>

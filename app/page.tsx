@@ -7,18 +7,31 @@ import { Differentiator } from "@/components/Differentiator";
 import { Faq } from "@/components/Faq";
 import { FinalCta } from "@/components/FinalCta";
 import { Footer } from "@/components/Footer";
+import { Reveal } from "@/components/Reveal";
 
 export default function Home() {
   return (
     <main>
       <Nav />
       <Hero />
-      <ProblemFunnel />
-      <RecognitionCards />
-      <HowItWorks />
-      <Differentiator />
-      <Faq />
-      <FinalCta />
+      <Reveal>
+        <ProblemFunnel />
+      </Reveal>
+      <Reveal>
+        <RecognitionCards />
+      </Reveal>
+      <Reveal>
+        <HowItWorks />
+      </Reveal>
+      <Reveal>
+        <Differentiator />
+      </Reveal>
+      <Reveal>
+        <Faq />
+      </Reveal>
+      <Reveal>
+        <FinalCta />
+      </Reveal>
       <Footer />
     </main>
   );
