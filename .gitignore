@@ -12,3 +12,6 @@ out
 *.pem
 *.key
 *.p12
+
+# artefatos gerados
+*.tsbuildinfo
