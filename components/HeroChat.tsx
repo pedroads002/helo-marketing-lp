@@ -18,9 +18,11 @@ const MESSAGES = [
 // O HTML do servidor já traz as duas primeiras mensagens; o resto entra ao vivo.
 const INITIAL_VISIBLE = 2;
 
-// Intervalo entre uma mensagem e a seguinte, e quanto dele a Helô passa "digitando".
-const GAP_MS = 10_000;
-const TYPING_MS = 3_500;
+// O paciente leva 10 s para ler e responder; a Helô responde em ~3 s (lê, "digita", envia).
+const PATIENT_GAP_MS = 10_000;
+const HELO_READ_MS = 600;
+const HELO_TYPING_MS = 2_400;
+const END_HOLD_MS = 10_000;
 
 export function HeroChat() {
   const [count, setCount] = useState(INITIAL_VISIBLE);
@@ -57,19 +59,19 @@ export function HeroChat() {
           while (!inView && !cancelled) await wait(300);
           if (cancelled) return;
           if (MESSAGES[i].from === "helo") {
-            await wait(GAP_MS - TYPING_MS);
+            await wait(HELO_READ_MS);
             if (cancelled) return;
             setTyping(true);
-            await wait(TYPING_MS);
+            await wait(HELO_TYPING_MS);
             if (cancelled) return;
             setTyping(false);
           } else {
-            await wait(GAP_MS);
+            await wait(PATIENT_GAP_MS);
             if (cancelled) return;
           }
           setCount(i + 1);
         }
-        await wait(GAP_MS);
+        await wait(END_HOLD_MS);
         if (cancelled) return;
         setCount(INITIAL_VISIBLE);
       }

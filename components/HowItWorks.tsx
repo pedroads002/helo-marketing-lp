@@ -2,7 +2,7 @@ const STEPS = [
   {
     n: "01",
     title: "Responde na hora",
-    body: "A Helô recebe a mensagem e já acolhe o lead, 24h, todo santo dia — sem depender de ninguém estar disponível.",
+    body: "A Helô recebe a mensagem e já acolhe o paciente, 24h, todo santo dia — sem depender de ninguém estar disponível.",
   },
   {
     n: "02",
@@ -12,7 +12,7 @@ const STEPS = [
   {
     n: "03",
     title: "Entrega pronto pro fechamento",
-    body: "Quando o lead está qualificado, seu time recebe um resumo organizado — nome, contexto, prioridades — pra fechar.",
+    body: "Quando o paciente está qualificado, seu time recebe um resumo organizado — nome, contexto, prioridades — pra fechar.",
   },
   {
     n: "04",
