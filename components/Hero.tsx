@@ -1,5 +1,4 @@
 import { Sparkles } from "lucide-react";
-import { LogoAvatar } from "./Logo";
 import { HeroChat } from "./HeroChat";
 import { Reveal } from "./Reveal";
 import { CountUp } from "./CountUp";
@@ -71,20 +70,7 @@ export function Hero() {
         </div>
 
         <div className="hero-tilt relative z-10 w-full max-w-[420px] rounded-[24px] bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] p-5 sm:rounded-[28px] sm:p-7 lg:flex-1 lg:basis-[380px]">
-          <div className="flex flex-col gap-3 rounded-[18px] bg-white/95 p-4 shadow-[0_20px_40px_rgba(47,107,63,0.14)] backdrop-blur-sm sm:p-[18px]">
-            <div className="flex items-center gap-2.5 border-b border-[#eef3e6] pb-2.5">
-              <LogoAvatar size={28} />
-              <span className="text-sm font-semibold">Helô · agora</span>
-              <span className="ml-auto flex items-center gap-1.5 text-[11px] font-medium text-helo-green">
-                <span className="relative flex h-2 w-2">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-helo-green-mid opacity-75" />
-                  <span className="relative inline-flex h-2 w-2 rounded-full bg-helo-green-mid" />
-                </span>
-                online
-              </span>
-            </div>
-            <HeroChat />
-          </div>
+          <HeroChat />
         </div>
       </div>
 

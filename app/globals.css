@@ -118,3 +118,49 @@
     opacity: 0 !important;
   }
 }
+
+/* Janela de conversa estilo WhatsApp (só cores da paleta da Helô). */
+.wa-wallpaper {
+  background-color: #eaf3dd;
+  background-image:
+    radial-gradient(rgba(65, 117, 74, 0.09) 1.2px, transparent 1.4px),
+    radial-gradient(rgba(171, 135, 254, 0.09) 1.2px, transparent 1.4px);
+  background-size: 22px 22px, 22px 22px;
+  background-position: 0 0, 11px 11px;
+}
+.wa-bubble {
+  position: relative;
+  box-shadow: 0 1px 0.5px rgba(31, 59, 39, 0.14);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.wa-in {
+  background: #ffffff;
+}
+.wa-out {
+  background: #c9fd8b;
+}
+.wa-tail::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+}
+.wa-in.wa-tail {
+  border-top-left-radius: 0;
+}
+.wa-in.wa-tail::before {
+  left: -8px;
+  border-width: 0 8px 8px 0;
+  border-color: transparent #ffffff transparent transparent;
+}
+.wa-out.wa-tail {
+  border-top-right-radius: 0;
+}
+.wa-out.wa-tail::before {
+  right: -8px;
+  border-width: 0 0 8px 8px;
+  border-color: transparent transparent transparent #c9fd8b;
+}
