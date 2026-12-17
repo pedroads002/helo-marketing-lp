@@ -28,9 +28,9 @@ const MESSAGES: { from: Sender; text: string; time: string }[] = [
   { from: "helo", time: "14:33", text: "Compreendo perfeitamente. Esse excesso costuma pesar no olhar e incomodar bastante no dia a dia. Há quanto tempo você sente isso?" },
   { from: "patient", time: "14:34", text: "Desde adolescente... mas com 42 anos, e em processo de perda de peso, ficou mais evidente" },
   { from: "helo", time: "14:34", text: "Isso é bem comum, Jaqueline. Com a perda de peso, esse excesso costuma mesmo ficar mais evidente." },
-  { from: "helo", time: "14:35", text: "Muitos pacientes chegam com essa mesma queixa. Nossa clínica é especializada em estética facial avançada, e temos como principal especialidade a blefaroplastia" },
-  { from: "helo", time: "14:35", text: "É um procedimento que remove o excesso de pele das pálpebras, tanto superiores quanto inferiores" },
-  { from: "helo", time: "14:35", text: "Consequentemente entrega um resultado natural, eficiente e harmônico, respeitando e realçando a sua identidade" },
+  { from: "helo", time: "14:35", text: "Muitos pacientes chegam com essa mesma queixa. Nossa clínica é especializada em estética facial avançada, e temos como principal especialidade a blefaroplastia." },
+  { from: "helo", time: "14:35", text: "É um procedimento que remove o excesso de pele das pálpebras, tanto superiores quanto inferiores." },
+  { from: "helo", time: "14:35", text: "Consequentemente entrega um resultado natural, eficiente e harmônico, respeitando e realçando a sua identidade." },
   { from: "helo", time: "14:36", text: "É claro que cada caso é único, e a consulta de avaliação é indispensável, mas até aqui, o que te falei faz sentido com o que você procura?" },
 ];
 
