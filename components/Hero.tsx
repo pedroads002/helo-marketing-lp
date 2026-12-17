@@ -1,13 +1,20 @@
 import { Sparkles } from "lucide-react";
 import { LogoAvatar } from "./Logo";
 import { HeroChat } from "./HeroChat";
+import { Reveal } from "./Reveal";
+import { CountUp } from "./CountUp";
+import { ri } from "@/lib/reveal";
 import { WHATSAPP_LINK } from "@/lib/constants";
 
-const STATS = [
-  { value: "24h", label: "Atendimento ativo, 7 dias por semana" },
+const STATS: {
+  value: string;
+  count?: { to: number; suffix: string };
+  label: string;
+}[] = [
+  { value: "24h", count: { to: 24, suffix: "h" }, label: "Atendimento ativo, 7 dias por semana" },
   { value: "Segundos", label: "Tempo de resposta ao paciente" },
   { value: "0", label: "Pacientes esquecidos sem resposta" },
-  { value: "100%", label: "Conversas registradas e rastreáveis" },
+  { value: "100%", count: { to: 100, suffix: "%" }, label: "Conversas registradas e rastreáveis" },
 ];
 
 export function Hero() {
@@ -63,7 +70,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative z-10 w-full max-w-[420px] rounded-[24px] bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] p-5 sm:rounded-[28px] sm:p-7 lg:flex-1 lg:basis-[380px]">
+        <div className="hero-tilt relative z-10 w-full max-w-[420px] rounded-[24px] bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] p-5 sm:rounded-[28px] sm:p-7 lg:flex-1 lg:basis-[380px]">
           <div className="flex flex-col gap-3 rounded-[18px] bg-white/95 p-4 shadow-[0_20px_40px_rgba(47,107,63,0.14)] backdrop-blur-sm sm:p-[18px]">
             <div className="flex items-center gap-2.5 border-b border-[#eef3e6] pb-2.5">
               <LogoAvatar size={28} />
@@ -81,19 +88,24 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="mx-auto mt-8 grid max-w-[1180px] grid-cols-2 gap-3 sm:mt-[52px] sm:flex sm:flex-wrap sm:gap-5">
-        {STATS.map((s) => (
+      <Reveal className="mx-auto mt-8 grid max-w-[1180px] grid-cols-2 gap-3 sm:mt-[52px] sm:flex sm:flex-wrap sm:gap-5">
+        {STATS.map((s, i) => (
           <div
             key={s.label}
-            className="rounded-2xl border border-[#e7f3d6] bg-white px-4 py-5 text-center transition-all duration-200 hover:-translate-y-0.5 hover:border-helo-lime hover:shadow-[0_12px_24px_rgba(65,117,74,0.12)] sm:min-w-[150px] sm:flex-1 sm:rounded-[22px] sm:px-6 sm:py-6"
+            style={ri(i)}
+            className="reveal-item rounded-2xl border border-[#e7f3d6] bg-white px-4 py-5 text-center transition-all duration-200 hover:-translate-y-0.5 hover:border-helo-lime hover:shadow-[0_12px_24px_rgba(65,117,74,0.12)] sm:min-w-[150px] sm:flex-1 sm:rounded-[22px] sm:px-6 sm:py-6"
           >
             <div className="font-display text-[22px] font-bold text-helo-green-mid sm:text-[30px]">
-              {s.value}
+              {s.count ? (
+                <CountUp to={s.count.to} suffix={s.count.suffix} />
+              ) : (
+                s.value
+              )}
             </div>
             <div className="mt-1 text-[11.5px] text-helo-green sm:text-[13px]">{s.label}</div>
           </div>
         ))}
-      </div>
+      </Reveal>
     </section>
   );
 }

@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
+import { Reveal } from "./Reveal";
+import { ri } from "@/lib/reveal";
 
 const ITEMS: { q: string; a: React.ReactNode }[] = [
   {
@@ -41,19 +43,22 @@ export function Faq() {
   return (
     <section id="duvidas" className="bg-white px-5 py-16 sm:px-8 sm:py-20 lg:py-[100px]">
       <div className="mx-auto max-w-[820px]">
-        <div className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-helo-green sm:text-[13px] sm:tracking-[0.18em]">
+        <Reveal>
+        <div style={ri(0)} className="reveal-item text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-helo-green sm:text-[13px] sm:tracking-[0.18em]">
           Dúvidas frequentes
         </div>
-        <h2 className="my-3 mb-8 text-center font-display text-[26px] font-bold sm:my-4 sm:mb-12 sm:text-[30px] lg:text-[34px]">
+        <h2 style={ri(1)} className="reveal-item my-3 mb-8 text-center font-display text-[26px] font-bold sm:my-4 sm:mb-12 sm:text-[30px] lg:text-[34px]">
           O que a gente sempre ouve.
         </h2>
-        <div className="flex flex-col gap-3">
+        </Reveal>
+        <Reveal className="flex flex-col gap-3">
           {ITEMS.map((item, i) => {
             const isOpen = open === i;
             return (
               <div
                 key={item.q}
-                className="rounded-2xl border border-[#e7f3d6] bg-white transition-colors duration-200 hover:border-helo-lilac sm:rounded-[22px]"
+                style={ri(i)}
+                className="reveal-item rounded-2xl border border-[#e7f3d6] bg-white transition-colors duration-200 hover:border-helo-lilac sm:rounded-[22px]"
               >
                 <button
                   type="button"
@@ -80,7 +85,7 @@ export function Faq() {
               </div>
             );
           })}
-        </div>
+        </Reveal>
       </div>
     </section>
   );

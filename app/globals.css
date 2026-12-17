@@ -10,3 +10,111 @@
     color: transparent;
   }
 }
+
+/*
+ * Movimento de entrada ao rolar.
+ * Só opacity/transform (barato em celular). O estado "hidden" é aplicado por JS
+ * apenas a grupos abaixo da dobra; sem JS ou com movimento reduzido tudo fica visível.
+ * Os keyframes usam fill-mode "backwards": ao terminar, nenhum estilo fica preso
+ * e os hovers dos cartões continuam funcionando normalmente.
+ */
+:root {
+  --reveal-y: 18px;
+  --reveal-step: 70ms;
+  --reveal-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --tilt-ease: cubic-bezier(0.3, 0.7, 0.25, 1);
+}
+@media (min-width: 640px) {
+  :root {
+    --reveal-y: 26px;
+    --reveal-step: 85ms;
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, var(--reveal-y), 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes reveal-tilt {
+  from {
+    opacity: 0;
+    transform: perspective(1100px) translate3d(0, var(--reveal-y), 0)
+      rotateX(var(--tilt-x, 9deg)) rotateY(var(--tilt-y, -7deg));
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1100px) translate3d(0, 0, 0) rotateX(0) rotateY(0);
+  }
+}
+@keyframes line-draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes ring-once {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+[data-reveal="hidden"] .reveal-item,
+[data-reveal="hidden"] .reveal-tilt {
+  opacity: 0;
+}
+[data-reveal="hidden"] .reveal-line {
+  transform: scaleX(0);
+}
+[data-reveal="shown"] .reveal-item {
+  animation: reveal-up 640ms var(--reveal-ease) calc(var(--i, 0) * var(--reveal-step)) backwards;
+}
+[data-reveal="shown"] .reveal-tilt {
+  animation: reveal-tilt 1100ms var(--tilt-ease) calc(var(--i, 0) * var(--reveal-step)) backwards;
+}
+[data-reveal="shown"] .reveal-line {
+  transform-origin: left center;
+  animation: line-draw 800ms var(--reveal-ease) calc(var(--i, 0) * var(--reveal-step) + 250ms) backwards;
+}
+[data-reveal="shown"] .reveal-ring {
+  animation: ring-once 1400ms ease-out calc(var(--i, 0) * var(--reveal-step) + 700ms) 2 backwards;
+}
+
+/* Entrada do cartão de chat da Hero (carrega com a página, sem JS). */
+.hero-tilt {
+  animation: reveal-tilt 1200ms var(--tilt-ease) 100ms backwards;
+}
+
+@media (max-width: 639px) {
+  :root {
+    --tilt-x: 6deg;
+    --tilt-y: -4deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] .reveal-item,
+  [data-reveal] .reveal-tilt,
+  [data-reveal] .reveal-line,
+  [data-reveal] .reveal-ring,
+  .hero-tilt {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  [data-reveal] .reveal-ring {
+    opacity: 0 !important;
+  }
+}

@@ -1,3 +1,6 @@
+import { Reveal } from "./Reveal";
+import { ri } from "@/lib/reveal";
+
 const STEPS = [
   {
     n: "01",
@@ -43,17 +46,20 @@ export function HowItWorks() {
         className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[260px] w-[520px] max-w-full -translate-x-1/2 rounded-full bg-helo-lime/15 blur-3xl"
       />
       <div className="mx-auto max-w-[1180px]">
-        <div className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-helo-lime sm:text-[13px] sm:tracking-[0.18em]">
+        <Reveal>
+        <div style={ri(0)} className="reveal-item text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-helo-lime sm:text-[13px] sm:tracking-[0.18em]">
           Como a Helô funciona
         </div>
-        <h2 className="mx-auto mt-4 mb-8 max-w-[720px] text-center font-display text-[26px] font-bold leading-[1.3] text-helo-cream sm:mb-14 sm:text-[32px] lg:text-[36px] lg:leading-[1.25]">
+        <h2 style={ri(1)} className="reveal-item mx-auto mt-4 mb-8 max-w-[720px] text-center font-display text-[26px] font-bold leading-[1.3] text-helo-cream sm:mb-14 sm:text-[32px] lg:text-[36px] lg:leading-[1.25]">
           Do primeiro &ldquo;oi&rdquo; ao paciente qualificado — sem você operar.
         </h2>
-        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 sm:gap-[22px] lg:grid-cols-4">
+        </Reveal>
+        <Reveal className="grid grid-cols-1 gap-7 sm:grid-cols-2 sm:gap-[22px] lg:grid-cols-4">
           {STEPS.map((s, i) => (
             <div
               key={s.n}
-              className="rounded-2xl transition-transform duration-200 hover:-translate-y-1 sm:p-2"
+              style={ri(i)}
+              className="reveal-item rounded-2xl transition-transform duration-200 hover:-translate-y-1 sm:p-2"
             >
               <div className="flex items-center gap-3">
                 <span className="font-display text-[32px] font-bold text-helo-lime opacity-60 sm:text-[40px]">
@@ -62,7 +68,8 @@ export function HowItWorks() {
                 {i < STEPS.length - 1 && (
                   <span
                     aria-hidden="true"
-                    className="hidden h-px flex-1 bg-gradient-to-r from-helo-lime/50 to-transparent lg:block"
+                    style={ri(i)}
+                    className="reveal-line hidden h-px flex-1 bg-gradient-to-r from-helo-lime/50 to-transparent lg:block"
                   />
                 )}
               </div>
@@ -74,7 +81,7 @@ export function HowItWorks() {
               </div>
             </div>
           ))}
-        </div>
+        </Reveal>
       </div>
     </section>
   );
