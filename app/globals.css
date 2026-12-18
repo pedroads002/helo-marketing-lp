@@ -164,3 +164,10 @@
   border-width: 0 0 8px 8px;
   border-color: transparent transparent transparent #c9fd8b;
 }
+
+/* Inclinação 3D por ponteiro (ver PointerTilt): só anima transform e sombra. */
+[data-tilt] {
+  transition-property: transform, box-shadow, border-color;
+  transition-duration: 180ms;
+  transition-timing-function: ease-out;
+}

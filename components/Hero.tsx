@@ -59,7 +59,7 @@ export function Hero() {
           <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-[18px]">
             <a
               href={WHATSAPP_LINK}
-              className="inline-flex items-center gap-2.5 rounded-full bg-helo-green-mid px-6 py-3.5 text-[15px] font-semibold text-helo-cream shadow-[0_10px_24px_rgba(47,107,63,0.25)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-helo-green-dark hover:shadow-[0_14px_28px_rgba(47,107,63,0.32)] sm:px-[30px] sm:py-4 sm:text-base"
+              className="inline-flex items-center gap-2.5 rounded-full bg-helo-green-mid px-6 py-3.5 text-[15px] font-semibold text-helo-cream shadow-[inset_0_1px_0_rgba(255,255,255,0.16),0_10px_24px_rgba(47,107,63,0.25)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-helo-green-dark hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.16),0_14px_28px_rgba(47,107,63,0.32)] active:translate-y-0 active:shadow-[0_3px_8px_rgba(47,107,63,0.25)] sm:px-[30px] sm:py-4 sm:text-base"
             >
               Falar com a Helô agora →
             </a>
@@ -69,7 +69,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="hero-tilt relative z-10 w-full max-w-[420px] rounded-[24px] bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] p-5 sm:rounded-[28px] sm:p-7 lg:flex-1 lg:basis-[380px]">
+        <div data-tilt="3" data-tilt-lift="none" className="hero-tilt relative z-10 w-full max-w-[420px] rounded-[24px] bg-gradient-to-br from-[#dff6c6] to-[#e7ddfb] p-5 sm:rounded-[28px] sm:p-7 lg:flex-1 lg:basis-[380px]">
           <HeroChat />
         </div>
       </div>
@@ -79,7 +79,7 @@ export function Hero() {
           <div
             key={s.label}
             style={ri(i)}
-            className="reveal-item rounded-2xl border border-[#e7f3d6] bg-white px-4 py-5 text-center transition-all duration-200 hover:-translate-y-0.5 hover:border-helo-lime hover:shadow-[0_12px_24px_rgba(65,117,74,0.12)] sm:min-w-[150px] sm:flex-1 sm:rounded-[22px] sm:px-6 sm:py-6"
+            data-tilt="5" className="reveal-item rounded-2xl border border-[#e7f3d6] bg-white px-4 py-5 text-center transition-all duration-200 hover:border-helo-lime hover:shadow-[0_12px_24px_rgba(65,117,74,0.12)] sm:min-w-[150px] sm:flex-1 sm:rounded-[22px] sm:px-6 sm:py-6"
           >
             <div className="font-display text-[22px] font-bold text-helo-green-mid sm:text-[30px]">
               {s.count ? (

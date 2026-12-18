@@ -23,7 +23,7 @@ export function FinalCta() {
         <a
           href={WHATSAPP_LINK}
           style={ri(2)}
-          className="reveal-item inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-helo-green-mid px-7 py-4 text-[15px] font-semibold text-helo-cream shadow-[0_10px_24px_rgba(47,107,63,0.25)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-helo-green-dark hover:shadow-[0_14px_28px_rgba(47,107,63,0.32)] sm:w-auto sm:px-9 sm:py-[18px] sm:text-[17px]"
+          className="reveal-item inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-helo-green-mid px-7 py-4 text-[15px] font-semibold text-helo-cream shadow-[inset_0_1px_0_rgba(255,255,255,0.16),0_10px_24px_rgba(47,107,63,0.25)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-helo-green-dark hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.16),0_14px_28px_rgba(47,107,63,0.32)] active:translate-y-0 active:shadow-[0_3px_8px_rgba(47,107,63,0.25)] sm:w-auto sm:px-9 sm:py-[18px] sm:text-[17px]"
         >
           Falar com a Helô no WhatsApp →
         </a>

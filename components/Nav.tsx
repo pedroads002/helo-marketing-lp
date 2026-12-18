@@ -15,7 +15,7 @@ export function Nav() {
           </a>
           <a
             href={WHATSAPP_LINK}
-            className="rounded-full bg-helo-green-mid px-4 py-2 text-[13px] font-semibold text-helo-cream transition-colors duration-200 hover:bg-helo-green-dark sm:px-5 sm:py-2.5 sm:text-sm"
+            className="rounded-full bg-helo-green-mid px-4 py-2 text-[13px] font-semibold text-helo-cream transition-all duration-200 hover:bg-helo-green-dark active:translate-y-px sm:px-5 sm:py-2.5 sm:text-sm"
           >
             Falar com a Helô
           </a>

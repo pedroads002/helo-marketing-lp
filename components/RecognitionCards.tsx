@@ -60,7 +60,7 @@ export function RecognitionCards() {
             <Reveal key={c.quote} className="h-full">
             <div
               style={ri(i % 3)}
-              className="reveal-item h-full rounded-[22px] border border-[#e7f3d6] bg-white p-5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_28px_rgba(65,117,74,0.1)] sm:p-[26px]"
+              data-tilt="4" className="reveal-item h-full rounded-[22px] border border-[#e7f3d6] bg-white p-5 transition-all duration-200 hover:shadow-[0_14px_28px_rgba(65,117,74,0.1)] sm:p-[26px]"
             >
               <IconBadge icon={c.icon} size={44} />
               <div className="mb-2 mt-3 font-semibold italic">
