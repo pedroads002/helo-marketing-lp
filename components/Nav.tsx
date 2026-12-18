@@ -7,10 +7,10 @@ export function Nav() {
       <div className="mx-auto flex max-w-[1180px] items-center justify-between px-5 py-3 sm:px-8 sm:py-4">
         <Logo size={38} />
         <div className="flex flex-wrap items-center gap-7 text-sm font-medium">
-          <a href="#como-funciona" className="hidden md:inline">
+          <a href="/#como-funciona" className="hidden md:inline">
             Como funciona
           </a>
-          <a href="#duvidas" className="hidden md:inline">
+          <a href="/#duvidas" className="hidden md:inline">
             Dúvidas
           </a>
           <a

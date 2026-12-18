@@ -10,8 +10,16 @@ export function Footer() {
             Helô - Herval AI
           </span>
         </div>
-        <div className="text-[#dcf0d4]/70">
-          © 2026 Helô. Todos os direitos reservados.
+        <div className="flex flex-col items-center gap-1 sm:items-end">
+          <a
+            href="/privacidade"
+            className="inline-flex min-h-[44px] items-center font-medium text-helo-cream underline decoration-helo-lime/60 decoration-2 underline-offset-4 transition-colors hover:decoration-helo-lime"
+          >
+            Política de Privacidade
+          </a>
+          <div className="text-[#dcf0d4]/70">
+            © 2026 Helô. Todos os direitos reservados.
+          </div>
         </div>
       </div>
     </footer>
