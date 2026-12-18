@@ -27,7 +27,7 @@ export type PrivacyDoc = {
 export const PRIVACY: PrivacyDoc = {
   "title": "Política de Privacidade",
   "product": "Helô - Herval AI",
-  "updated": "Última atualização: 20/10/2026",
+  "updated": "Última atualização: 18/12/2026",
   "intro": [
     {
       "t": "p",
