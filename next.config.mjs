@@ -35,7 +35,15 @@ const nextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // Imagens públicas de pré-visualização: outros sites precisam poder exibi-las.
+      // Vem depois da regra global, então só esta política é relaxada (e só para elas).
+      {
+        source: "/:path*/(opengraph|twitter)-image.jpg",
+        headers: [{ key: "Cross-Origin-Resource-Policy", value: "cross-origin" }],
+      },
+    ];
   },
 };
 
