@@ -14,13 +14,13 @@ export function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-x-6 sm:justify-end">
             <a
               href="/sobre"
-              className="inline-flex min-h-[44px] items-center font-medium text-helo-cream underline decoration-helo-lime/60 decoration-2 underline-offset-4 transition-colors hover:decoration-helo-lime"
+              className="inline-flex min-h-[44px] items-center font-medium text-helo-cream transition-colors hover:text-helo-lime"
             >
-              Sobre a Helô
+              Sobre
             </a>
             <a
               href="/privacidade"
-              className="inline-flex min-h-[44px] items-center font-medium text-helo-cream underline decoration-helo-lime/60 decoration-2 underline-offset-4 transition-colors hover:decoration-helo-lime"
+              className="inline-flex min-h-[44px] items-center font-medium text-helo-cream transition-colors hover:text-helo-lime"
             >
               Política de Privacidade
             </a>
