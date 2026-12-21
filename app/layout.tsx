@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Baloo_2, Poppins } from "next/font/google";
 import "./globals.css";
+import { SITE_URL, shareMeta } from "@/lib/seo";
 
 const baloo = Baloo_2({
   subsets: ["latin"],
@@ -14,10 +15,15 @@ const poppins = Poppins({
   variable: "--font-poppins",
 });
 
+const TITLE = "Helô - IA de Performance Para Clínicas";
+const DESCRIPTION =
+  "A Helô atende, qualifica e deixa o paciente pronto pra fechar, 24 horas por dia, direto no WhatsApp.";
+
 export const metadata: Metadata = {
-  title: "Helô - IA de Performance Para Clínicas",
-  description:
-    "A Helô atende, qualifica e deixa o paciente pronto pra fechar, 24 horas por dia, direto no WhatsApp.",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
+  ...shareMeta({ title: TITLE, description: DESCRIPTION, path: "/" }),
 };
 
 export default function RootLayout({

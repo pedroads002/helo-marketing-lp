@@ -20,11 +20,16 @@ import { LogoAvatar } from "@/components/Logo";
 import { PointerTilt } from "@/components/PointerTilt";
 import { Reveal } from "@/components/Reveal";
 import { ri } from "@/lib/reveal";
+import { shareMeta } from "@/lib/seo";
+
+const TITLE = "Sobre a Helô | Atendimento comercial inteligente para estética avançada";
+const DESCRIPTION =
+  "Conheça a origem, o propósito e os diferenciais da Helô, solução de atendimento comercial inteligente desenvolvida para clínicas de estética avançada.";
 
 export const metadata: Metadata = {
-  title: "Sobre a Helô | Atendimento comercial inteligente para estética avançada",
-  description:
-    "Conheça a origem, o propósito e os diferenciais da Helô, solução de atendimento comercial inteligente desenvolvida para clínicas de estética avançada.",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...shareMeta({ title: TITLE, description: DESCRIPTION, path: "/sobre" }),
 };
 
 const KICKER =

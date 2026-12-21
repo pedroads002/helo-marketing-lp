@@ -8,11 +8,16 @@ import {
   type PrivacyBlock,
   type PrivacySection,
 } from "@/lib/privacy-content";
+import { shareMeta } from "@/lib/seo";
+
+const TITLE = "Política de Privacidade | Helô";
+const DESCRIPTION =
+  "Como a Helô trata dados pessoais: quais dados, para quais finalidades, com quem são compartilhados e como exercer seus direitos (LGPD).";
 
 export const metadata: Metadata = {
-  title: "Política de Privacidade | Helô",
-  description:
-    "Como a Helô trata dados pessoais: quais dados, para quais finalidades, com quem são compartilhados e como exercer seus direitos (LGPD).",
+  title: TITLE,
+  description: DESCRIPTION,
+  ...shareMeta({ title: TITLE, description: DESCRIPTION, path: "/privacidade" }),
 };
 
 const EMAIL = /([\w.+-]+@[\w-]+(?:\.[\w-]+)+)/g;
